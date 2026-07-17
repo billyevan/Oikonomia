@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oikonomia — How an Economy Works</title>
+    <meta name="description" content="An interactive 3D city that shows how macroeconomic policy shapes the lives of people. Move the levers of fiscal, monetary, labor, resource and trade policy and watch the economy respond." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="scene-container"></div>
+      <div id="labels-layer"></div>
+
+      <header id="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Oikonomia</span>
+        </div>
+        <div class="topbar-right">
+          <button id="btn-about" class="pill pill-ghost" type="button"></button>
+          <button id="btn-lang" class="pill pill-ghost" type="button"></button>
+          <div id="status-pill" class="pill pill-status">
+            <span class="status-dot"></span>
+            <span class="status-text"></span>
+            <span class="status-time"></span>
+          </div>
+        </div>
+      </header>
+
+      <aside id="policy-panel"></aside>
+
+      <div id="view-tools"></div>
+
+      <div id="cascade-card"></div>
+      <div id="toasts"></div>
+
+      <div id="zone-card"></div>
+      <div id="indicator-card"></div>
+      <div id="info-modal"></div>
+
+      <footer id="hud"></footer>
+
+      <div id="intro-overlay"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
